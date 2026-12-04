@@ -15,11 +15,15 @@ RIFT connects detailed waveform models to parameter estimation. Read the [founda
 
 [Inference software and public outputs]({{ '/repositories/' | relative_url }}#inference)
 
+The [RIFT O4-era preprint](https://arxiv.org/abs/2611.33239) describes calibration marginalization, operating-point choices, and cross-code likelihood validation.
+
 ## Black holes in galactic nuclei
 
 Recent group preprints examine [strong star–black-hole encounters in AGN disks](https://arxiv.org/abs/2610.40144) and [numerical-relativity surrogate models for AGN-channel merger dynamics](https://arxiv.org/abs/2610.37895). Follow the papers for author credit, model assumptions, and the scope of the results.
 
 [Astrophysics research notes]({{ '/astrophysics/' | relative_url }})
+
+The [McFACTS software preprint](https://arxiv.org/abs/2611.41737) describes population synthesis of black holes and stars in active galactic nuclei, including binary formation and mergers.
 
 ## Multimessenger models
 
@@ -29,11 +33,17 @@ Kilonova light-curve modeling connects merger ejecta to observations. See [Kedia
 
 ## Dense matter and neutron-star structure
 
+[O’Shaughnessy and Zhu’s December 2026 preprint](https://arxiv.org/abs/2612.02769) examines how smoothing priors affect nonparametric inference of the nuclear equation of state.
+
 [NuclearMatter-Backend]({{ '/software/nuclear-matter-backend/' | relative_url }}) connects nuclear equations of state to stellar structure, tidal deformability, and inference interfaces. Its contribution page covers the scientific foundations, implemented tools, reference comparisons, and cooling/rotation extensions.
 
 ## Hierarchical merger populations
 
 The [hierarchical AD population engine]({{ '/software/hierarchical-ad-pop-engine/' | relative_url }}) connects merger environments and formation histories to a differentiable population model, building on [Doctor and collaborators’ coagulation framework](https://arxiv.org/abs/1911.04424).
+
+## Supernova kicks and selection
+
+[Selection-aware inference of supernova kicks](https://arxiv.org/abs/2611.31123) examines how binary survival and observational selection enter inference of natal kicks, using a differentiable model of binary evolution.
 
 ## Experimental AI research workflows
 
