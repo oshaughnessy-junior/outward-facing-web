@@ -35,6 +35,7 @@ Associate Professor, School of Physics and Astronomy, RIT
 - **[Zoe Rosenberg](https://ui.adsabs.harvard.edu/search/q=author%3A"Rosenberg%2C+Zoe")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Ph.D. student studying how supernova-convection assumptions affect binary-black-hole populations.
 - **[Deanna Fernando](https://ui.adsabs.harvard.edu/search/q=author%3A"Fernando%2C+Deanna")** - Information pending (CCRG profile not found)
 - **[Zainab Mangi](https://ui.adsabs.harvard.edu/search/q=author%3A"Mangi%2C+Zainab")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Fulbright Ph.D. student studying black-hole dynamics in chaotic three-body systems and gravitational-wave signatures.
+- **[Meesum Qazalbash](https://qazalbash.github.io/)** - Ph.D. student developing computational tools for gravitational-wave inference.
 
 ### Alumni
 
