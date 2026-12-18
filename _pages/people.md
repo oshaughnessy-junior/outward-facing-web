@@ -33,7 +33,7 @@ Associate Professor, School of Physics and Astronomy, RIT
 - **[Patricia McMillin](https://ui.adsabs.harvard.edu/search/q=author%3A"McMillin%2C+Patricia")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Ph.D. student studying parameter estimation for eccentric binary black-hole systems.
 - **[Rachel Mechum](https://ui.adsabs.harvard.edu/search/q=author%3A"Mechum%2C+Rachel")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Ph.D. student researching high-mass-ratio binary black holes and their formation and evolution.
 - **[Zoe Rosenberg](https://ui.adsabs.harvard.edu/search/q=author%3A"Rosenberg%2C+Zoe")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Ph.D. student studying how supernova-convection assumptions affect binary-black-hole populations.
-- **[Deanna Fernando](https://ui.adsabs.harvard.edu/search/q=author%3A"Fernando%2C+Deanna")** - Information pending (CCRG profile not found)
+- **[Deanna Fernando](https://ui.adsabs.harvard.edu/search/q=author%3A"Fernando%2C+Deanna")**
 - **[Zainab Mangi](https://ui.adsabs.harvard.edu/search/q=author%3A"Mangi%2C+Zainab")** - [CCRG directory](https://www.rit.edu/ccrg/people) - Fulbright Ph.D. student studying black-hole dynamics in chaotic three-body systems and gravitational-wave signatures.
 - **[Meesum Qazalbash](https://qazalbash.github.io/)** - Ph.D. student developing computational tools for gravitational-wave inference.
 

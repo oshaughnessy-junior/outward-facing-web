@@ -1,6 +1,6 @@
 {
-  "last_successful_refresh": "2026-12-04T15:06:59.072089+00:00",
+  "last_successful_refresh": "2026-12-18T16:09:33.588950+00:00",
   "query": "reviewed public metadata; explicit IDs",
-  "records_checked": ["2612.02769", "2611.41737", "2611.33239", "2611.31123", "2611.26534"],
-  "records_added": ["2612.02769", "2611.41737", "2611.33239", "2611.31123"]
+  "records_checked": ["2612.29074", "2612.29073", "2612.02769"],
+  "records_added": ["2612.29074", "2612.29073"]
 }

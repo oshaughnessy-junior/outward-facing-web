@@ -17,6 +17,8 @@ RIFT connects detailed waveform models to parameter estimation. Read the [founda
 
 The [RIFT O4-era preprint](https://arxiv.org/abs/2611.33239) describes calibration marginalization, operating-point choices, and cross-code likelihood validation.
 
+The LIGO Scientific, Virgo and KAGRA collaborations’ December 2026 preprints provide the [GWTC-6.0 catalog introduction](https://arxiv.org/abs/2612.29073) and [methods for identifying and characterizing gravitational-wave transients](https://arxiv.org/abs/2612.29074). These are collaboration-wide results; follow the primary records for full author credit and methods.
+
 ## Black holes in galactic nuclei
 
 Recent group preprints examine [strong star–black-hole encounters in AGN disks](https://arxiv.org/abs/2610.40144) and [numerical-relativity surrogate models for AGN-channel merger dynamics](https://arxiv.org/abs/2610.37895). Follow the papers for author credit, model assumptions, and the scope of the results.
