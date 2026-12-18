@@ -21,7 +21,7 @@ class Links(HTMLParser):
 page = Links()
 page.feed((Path(sys.argv[1]) / 'publications/index.html').read_text())
 # New arrivals and an earlier imported eprint must expose clickable primary sources.
-for ident in ('2612.02769', '2611.41737', '2611.33239', '2611.31123',
+for ident in ('2612.29074', '2612.29073', '2612.02769', '2611.41737', '2611.33239', '2611.31123',
               '2611.26534', '2609.29969', '2610.40144'):
     assert f'https://arxiv.org/abs/{ident}' in page.hrefs, ident
 assert 'https://arxiv.org/abs/' not in page.hrefs, 'Empty arXiv button'

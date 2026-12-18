@@ -19,8 +19,10 @@ permalink: /research/
 </div>
 
 <section class="research-disclosure" aria-labelledby="recent-preprints-heading">
-  <h2 id="recent-preprints-heading">Recent group preprints · November–December 2026</h2>
+  <h2 id="recent-preprints-heading">Recent research and collaboration preprints · November–December 2026</h2>
   <ul>
+    <li><a href="https://arxiv.org/abs/2612.29074">GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients</a> — LIGO Scientific, Virgo and KAGRA collaborations; 15 December 2026.</li>
+    <li><a href="https://arxiv.org/abs/2612.29073">GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog</a> — LIGO Scientific, Virgo and KAGRA collaborations; 14 December 2026.</li>
     <li><a href="https://arxiv.org/abs/2612.02769">Assessing the impact of smoothing priors on nonparametric inference of the nuclear equation of state</a> — O’Shaughnessy &amp; Zhu; 1 December 2026.</li>
     <li><a href="https://arxiv.org/abs/2611.41737">McFACTS: Monte carlo For AGN Channel Testing and Simulation</a> — Postiglione and collaborators; 30 November 2026.</li>
     <li><a href="https://arxiv.org/abs/2611.33239">RIFT for the O4 era: operating points, calibration marginalization, and cross-code validation</a> — O’Shaughnessy and collaborators; 24 November 2026.</li>
